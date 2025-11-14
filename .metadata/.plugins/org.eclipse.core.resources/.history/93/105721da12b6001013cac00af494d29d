@@ -1,0 +1,8 @@
+package in.ashokit.bean;
+
+public class Sony {
+
+	public void  sonyPrinter() {
+		System.out.println("sony Printer");	
+		}
+}

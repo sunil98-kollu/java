@@ -1,0 +1,12 @@
+package in.ashokit.bean;
+
+public  class Sony implements IPrinter {
+
+
+	 @Override
+	 public void print(String msg) {
+		// TODO Auto-generated method stub
+		
+	 }
+
+}

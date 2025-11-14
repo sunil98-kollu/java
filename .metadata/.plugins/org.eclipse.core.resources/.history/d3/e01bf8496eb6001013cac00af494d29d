@@ -1,0 +1,21 @@
+package in.ashokit.bean;
+
+public class ShoppingCart {
+ private IPayment iPayment;
+	 
+      public ShoppingCart() {
+        this.iPayment = iPayment;
+        System.out.println("ATM Constructor 0 param  executed");
+ }
+	 public ShoppingCart(IPayment iPayment) {
+	        this.iPayment = iPayment;
+	        System.out.println("ATM Constructor 1 param executed");
+	    }
+     public void setIPayment(IPayment iPayment) {
+	        this.iPayment = iPayment;
+     }
+
+		public void checkout() {
+			iPayment.pay("checkout  Successfully");
+		}
+}

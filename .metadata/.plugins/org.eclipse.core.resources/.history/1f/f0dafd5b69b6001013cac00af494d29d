@@ -1,0 +1,9 @@
+package in.ashokit.bean;
+
+public class CreditCardPayment  implements IPayment{
+
+	 @Override
+	    public void pay() {
+		 System.out.println("HP Printer: " + msg);
+	    }
+}

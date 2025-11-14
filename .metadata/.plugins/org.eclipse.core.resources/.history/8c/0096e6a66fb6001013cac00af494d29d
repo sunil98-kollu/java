@@ -1,0 +1,11 @@
+package in.ashokit.bean;
+
+public class DebitCardPayment implements IPayment {
+
+
+	    @Override
+	    public void pay(String msg) {
+		 System.out.println("DebitCardPayment : " );
+	    }
+
+}

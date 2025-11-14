@@ -1,0 +1,7 @@
+package in.ashokit.bean;
+
+public interface IPayment  {
+
+	 void pay(String msg);
+	
+}

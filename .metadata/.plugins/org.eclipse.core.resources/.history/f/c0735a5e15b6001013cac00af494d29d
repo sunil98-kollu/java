@@ -1,0 +1,9 @@
+package in.ashokit.bean;
+
+public interface IPrinter {
+
+	public void print();
+
+	void print(String msg);
+
+}

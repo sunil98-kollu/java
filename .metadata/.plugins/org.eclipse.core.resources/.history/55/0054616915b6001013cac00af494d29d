@@ -1,0 +1,9 @@
+package in.ashokit.bean;
+
+public abstract  class Sony implements IPrinter {
+	 @Override
+	    public void print(String msg) {
+	        System.out.println("Sony Printer: " + msg);
+	    }
+
+}

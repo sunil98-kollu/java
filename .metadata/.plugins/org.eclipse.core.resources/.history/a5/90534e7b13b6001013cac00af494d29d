@@ -1,0 +1,8 @@
+package in.ashokit.bean;
+
+public class Hp implements IPrinter {
+
+	public void  hpPrinter() {
+	System.out.println("Hp Printer");	
+	}
+}

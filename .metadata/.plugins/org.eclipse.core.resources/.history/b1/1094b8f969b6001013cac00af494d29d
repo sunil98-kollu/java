@@ -1,0 +1,14 @@
+package in.ashokit.bean;
+
+public class ShoppingCart {
+ private IPayment iPayment;
+	 
+	 public ShoppingCart(IPayment iPayment) {
+	        this.iPayment = iPayment;
+	        System.out.println("ATM Constructor executed");
+	    }
+
+	    public void withdraw() {
+	    	iPayment.pay("Amount Withdrawn Successfully");
+	    }
+}
